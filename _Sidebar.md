@@ -1,2 +1,2 @@
-* ## [Features](Features)
+* ### [Features](Features)
 * ### [Compatibility](Compatibility)
