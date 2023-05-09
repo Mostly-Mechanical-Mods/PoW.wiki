@@ -1,1 +1,1 @@
-[Features](Features.md)
+[Features](Features)
